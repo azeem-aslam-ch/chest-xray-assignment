@@ -1,7 +1,24 @@
-# Chest X-Ray Diagnostic Assistant 🩺
+<div align="center">
 
-A PyTorch + Streamlit app for **multi‑disease chest X‑ray classification** with **Grad‑CAM** visual explanations.  
-**Disclaimer:** Research/education only — not a medical device.
+# 🩻 Chest X-Ray Diagnostic Assistant
+
+**Multi-disease chest X-ray classification with Grad-CAM visual explanations.**
+<br/>Normal · COVID · Lung Opacity · Viral Pneumonia
+
+![PyTorch](https://img.shields.io/badge/PyTorch-1e293b?style=for-the-badge&logo=pytorch&logoColor=white)
+![DenseNet-121](https://img.shields.io/badge/DenseNet--121-1e293b?style=for-the-badge)
+![Grad-CAM](https://img.shields.io/badge/Grad--CAM-1e293b?style=for-the-badge)
+![DICOM](https://img.shields.io/badge/DICOM-1e293b?style=for-the-badge)
+![Streamlit](https://img.shields.io/badge/Streamlit-1e293b?style=for-the-badge&logo=streamlit&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-1e293b?style=for-the-badge)
+
+[![Live App](https://img.shields.io/badge/▶_Live_App-0284c7?style=for-the-badge)](https://chest-xray-app-mfawfpdbjakjdr7bsotynh.streamlit.app/)
+[![Model](https://img.shields.io/badge/Download_Model-1e293b?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/file/d/1JLddmWmofxj8fIjVzbu1iZlF8XQt8B2Z/view?usp=drive_link)
+
+</div>
+
+> [!WARNING]
+> Research and education only. This is not a medical device.
 
 ---
 
@@ -52,7 +69,7 @@ chest-xray-assignment/
 ---
 
 ## ✨ Features
-- **Classification:** `Normal`, `COVID`, `Lung_Opacity`, `Viral Pneumonia`
+- **Classification:** `Normal`, `COVID`, `Lung_Opacity`, `Viral Pneumonia` (DenseNet-121, ImageNet pre-trained)
 - **Explainability:** Grad‑CAM heatmaps
 - **DICOM support:** via `pydicom`
 - **Simple UI:** upload → predict → visualize
@@ -101,34 +118,6 @@ Open the local URL shown in the terminal (usually `http://localhost:8501`).
 - Results: `docs/RESULTS.md`, plus `models/metrics.json`, `models/validation_results.xlsx`  
 - Technical design: `docs/TECHNICAL.md`  
 - Model card: `models/model_card.md`
-
----
-
-## 🧷 .gitignore (recommended)
-```
-# Python / temp
-__pycache__/
-*.pyc
-.ipynb_checkpoints/
-.venv/
-*.log
-
-# OS
-.DS_Store
-
-# Models / artifacts
-*.pth
-models/
-```
-
-> Prefer hosting the model on Google Drive (link above). If you must keep it in the repo, use **Git LFS**:
-> ```bash
-> git lfs install
-> git lfs track "*.pth"
-> git add .gitattributes
-> git commit -m "Track model files with LFS"
-> git push
-> ```
 
 ---
 
